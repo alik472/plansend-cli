@@ -1,6 +1,6 @@
 {
   "name": "plansend",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Zero-dependency CLI & AI Agent Skill for PlanSend — approval-first social media publishing across 9 networks with no-login client review links.",
   "type": "module",
   "bin": {
