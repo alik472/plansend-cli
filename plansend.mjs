@@ -13,9 +13,9 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { pathToFileURL } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
-export const VERSION = '0.1.0';
+export const VERSION = '0.1.1';
 export const DEFAULT_URL = 'https://plansend.io';
 
 export class CliError extends Error {
@@ -763,9 +763,13 @@ export async function run(argv, {
 function isDirectRun() {
   if (!process.argv[1]) return false;
   try {
-    return import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href;
+    return fs.realpathSync(path.resolve(process.argv[1])) === fs.realpathSync(fileURLToPath(import.meta.url));
   } catch {
-    return false;
+    try {
+      return import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href;
+    } catch {
+      return false;
+    }
   }
 }
 
