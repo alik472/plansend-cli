@@ -4,7 +4,7 @@
   "description": "Zero-dependency CLI & AI Agent Skill for PlanSend — approval-first social media publishing across 9 networks with no-login client review links.",
   "type": "module",
   "bin": {
-    "plansend": "./plansend.mjs"
+    "plansend": "plansend.mjs"
   },
   "main": "./plansend.mjs",
   "files": [
@@ -37,7 +37,7 @@
   "homepage": "https://plansend.io/developers",
   "repository": {
     "type": "git",
-    "url": "https://github.com/alik472/plansend-cli.git"
+    "url": "git+https://github.com/alik472/plansend-cli.git"
   },
   "bugs": {
     "url": "https://github.com/alik472/plansend-cli/issues"
