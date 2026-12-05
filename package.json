@@ -1,0 +1,47 @@
+{
+  "name": "plansend",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI & AI Agent Skill for PlanSend — approval-first social media publishing across 9 networks with no-login client review links.",
+  "type": "module",
+  "bin": {
+    "plansend": "./plansend.mjs"
+  },
+  "main": "./plansend.mjs",
+  "files": [
+    "plansend.mjs",
+    "README.md",
+    "SKILL.md",
+    "skills/plansend/SKILL.md",
+    "server.json",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "plansend",
+    "social-media",
+    "scheduler",
+    "ai-agent",
+    "mcp",
+    "mcp-server",
+    "cli",
+    "agent-skill",
+    "approval-workflow",
+    "instagram",
+    "linkedin",
+    "tiktok",
+    "youtube",
+    "bluesky"
+  ],
+  "homepage": "https://plansend.io/developers",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alik472/plansend-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/alik472/plansend-cli/issues"
+  },
+  "author": "PlanSend <hello@plansend.io>",
+  "license": "MIT"
+}

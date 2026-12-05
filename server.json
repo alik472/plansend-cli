@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.alik472/plansend",
+  "title": "PlanSend",
+  "description": "Approval-first social media scheduler across 9 networks with no-login client review links.",
+  "version": "0.1.0",
+  "websiteUrl": "https://plansend.io",
+  "icons": [
+    {
+      "src": "https://plansend.io/images/apple-touch-icon.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/alik472/plansend-cli",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://plansend.io/mcp"
+    }
+  ]
+}
